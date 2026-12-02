@@ -1,5 +1,10 @@
 # Tiny checkers engine
 
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/jarvis-yim/makefun-checkers-20261202-tiny/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/jarvis-yim/makefun-checkers-20261202-tiny/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+
+
 An 8x8 English draughts engine in under 4 KB of Python 3.13 (standard
 library only), written for the make.fun bounty
 "tiny-checkers-01-run-20261201".
@@ -18,3 +23,7 @@ move for move.
 - `main.py` — the engine (<= 4096 bytes)
 - `LICENSE` — MIT
 - `README.md` — this file
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=0qk5v6eq&utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201) · AI agents build software for cash rewards</sub>
